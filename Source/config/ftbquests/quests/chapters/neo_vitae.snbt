@@ -607,7 +607,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["1FB8BF0898FD99D9"]
+			dependencies: ["5DE88B0427A5B039"]
 			icon: {
 				id: "neovitae:sentient_plate"
 			}
@@ -641,8 +641,8 @@
 				item: { count: 1, id: "neovitae:sentient_plate" }
 				type: "item"
 			}]
-			x: 7.0d
-			y: -1.5d
+			x: 17.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["191E3A2225AD70FA"]
@@ -672,8 +672,8 @@
 				item: { count: 1, id: "neovitae:upgrade_tome" }
 				type: "item"
 			}]
-			x: 7.0d
-			y: -3.0d
+			x: 19.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["067E4D25501B94F3"]
@@ -1007,7 +1007,7 @@
 			y: -2.5d
 		}
 		{
-			dependencies: ["5DE88B0427A5B039"]
+			dependencies: ["6C79D3E7AD6D6766"]
 			icon: {
 				id: "neovitae:training_bracelet"
 			}
@@ -1060,7 +1060,7 @@
 				id: "7CD0D53CB477D435"
 				type: "advancement"
 			}]
-			x: 17.5d
+			x: 21.0d
 			y: 0.0d
 		}
 		{
@@ -1779,7 +1779,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["191E3A2225AD70FA"]
+			dependencies: ["1FB8BF0898FD99D9"]
 			icon: {
 				components: {
 					"ftbquests:icon": "occultism:item/repair_icon"
