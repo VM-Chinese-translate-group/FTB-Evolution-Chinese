@@ -25,7 +25,7 @@
 		{
 			height: 2.0d
 			id: "2898075E50E96B31"
-			image: "eternal_starlight:textures/crest/guidance_of_stars.png"
+			image: "ftbquests:textures/shapes/hexagon/outline.png"
 			rotation: 0.0d
 			width: 2.0d
 			x: -24.0d
@@ -35,7 +35,7 @@
 			color: 12235775
 			height: 2.0d
 			id: "63E1D092F1C23A0F"
-			image: "eternal_starlight:textures/crest/guidance_of_stars.png"
+			image: "ftbquests:textures/shapes/hexagon/outline.png"
 			rotation: 0.0d
 			width: 2.0d
 			x: -24.0d

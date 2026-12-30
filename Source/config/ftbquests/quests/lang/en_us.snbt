@@ -231,9 +231,11 @@
 		""
 		"Each 1000mB of &5Antimatter&f can be turned into a single &5Antimatter Pellet&f."
 		"{@pagebreak}"
-		"&eNote&f: You'll need 3 &5Antimatter Pellet&f for the &6FTB Pyramid&f."
+		"&eNote&f: You'll need 5 &5Antimatter Pellets&f for the &6FTB Pyramid&f, one for each &dPlasmatic Core&f."
 		""
-		"This is equivalent to processing 30k uranium ingots, not counting what's needed to build everything else."
+		"This is equivalent to processing 50k uranium ingots, not counting what's needed to build everything else."
+		""
+		"You can skip the &5Antimatter&f by making the &dPlasmatic Cores&f with &5Helium Plasma&f from &eModern Industrialization&f instead."
 		""
 		"{image:ftbevolution:textures/quests/mekanism/sps_supercritical.png width:100 height:100 align:center}"
 	]
@@ -287,7 +289,9 @@
 	quest.028BF2D5CFCDA52A.quest_desc: [
 		"It's time to create the final item: the &zMechanized Super Computer&f."
 		""
-		"The first big step to creating this item will be to create the 14 &zChaotic Fusion Crafting Injectors&f needed to hold the recipe items."
+		"The first big step to creating this item is holding all of the recipe items, which normally takes 14 &zChaotic Fusion Crafting Injectors&f."
+		""
+		"An &aInjector Fusion Matrix&f can also do this craft in a single block, and only takes one &zChaotic Injector&f to make."
 		""
 		"You'll also need every pyramid item you've created so far on this journey, so I hope you have automated them along the way!"
 		""
@@ -1101,7 +1105,7 @@
 		"Note: Some of these alloys can also be crafted by hand or other modded machines, but doing so often consumes more resources."
 	]
 	quest.0A6E103A6945D11E.title: "&fThe &6Foundry"
-	quest.0A7737571F027A95.quest_desc: ["A hundred and eight runes and corners of Hellforged Block raise the altar to &cTier IV&f, home of the &cDominus Orb of Vitae&f and the most destructive rites in all of Vitaemancy."]
+	quest.0A7737571F027A95.quest_desc: ["A hundred runes and four capstones of Hellforged Block raise the altar to &cTier IV&f, home of the &cDominus Orb of Vitae&f and the most destructive rites in all of Vitaemancy."]
 	quest.0A7737571F027A95.title: "Tier IV: The Archmage's Orb"
 	quest.0A81E251CAB36215.quest_desc: [
 		"When powered, the &aCell Analyzer&f converts &aOrganic Matter&f into &aCells&f."
@@ -3269,7 +3273,7 @@
 	]
 	quest.1FB7C690C945F528.title: "&fThe &cClibano Forge"
 	quest.1FB8BF0898FD99D9.quest_desc: [
-		"Twenty-eight runes and four pillars capped in Blood Stained Glass raise the altar to &cTier II&f, where it can craft the &cVeneficus Orb of Vitae&f."
+		"Twenty-four runes and four pillars capped in Blood Stained Glass raise the altar to &cTier II&f, where it can craft the &cVeneficus Orb of Vitae&f."
 		""
 		"At Tier II the altar stops being a tool and becomes an engine."
 	]
@@ -3355,7 +3359,7 @@
 	quest.20B98E676C8CC943.quest_desc: [
 		"To craft some of the more advanced Talismans, you'll need &dAdominable Energy&f!"
 		""
-		"This can be found inside &bFargo's Dungeons&f, &cLooted from Bosses&f or &aCrafted in a Particle Collider&f and is used to craft talisman bases and most end-game items."
+		"This can be found inside &bFargo's Dungeons&f, &cLooted from Bosses&f or unpacked from &dCondensed Abominable Energy&f, which is &aCrafted in a Particle Collider&f. It is used to craft talisman bases and most end-game items."
 		""
 		"&bFargo's Dungeons&f can be found in the &cNether&f between y:25 and y:50."
 	]
@@ -4627,9 +4631,9 @@
 	quest.2E3D56F5BC1075DB.quest_desc: ["When installed in the &dEclipse Alloy Chestplate&f, this upgrade allows you to have creative flight."]
 	quest.2E3D56F5BC1075DB.title: "&fUpgrade: Flight"
 	quest.2E5484E8811384DA.quest_desc: [
-		"Saturated Tau, worked through the Athanor, condenses into a &cWeak Blood Shard&f."
+		"&cStrong Tau&f, worked through the Athanor, condenses into a &cWeak Blood Shard&f."
 		""
-		"It crowns the Tier III pillars and gates everything beyond, alongside stronger anointments and potion catalysts."
+		"It goes into the &cBloodstone Brick&f that caps the Tier III altar and gates everything beyond, alongside stronger anointments and potion catalysts."
 	]
 	quest.2E5484E8811384DA.title: "The Weak Blood Shard"
 	quest.2E56DB4CBFE2F37C.quest_desc: ["1 Imperium = 64 Inferium Essence"]
@@ -5069,9 +5073,9 @@
 	quest.321229F5E7574245.title: "&eEmerald Stoneplate Ring"
 	quest.3219123B72D9F360.title: "&3256B Chemical Storage Part"
 	quest.322E4A433B1665F7.quest_desc: [
-		"&6Bee Stingers&f hurt. Why not use them as ammo in a crossbow?"
+		"&6Bee Stingers&f hurt. Why not use them as ammo in a bow or crossbow?"
 		""
-		"Fire &a32 Bee Stingers&f from a crossbow to complete this challenge."
+		"Fire &a32 Bee Stingers&f from a bow or crossbow to complete this challenge."
 	]
 	quest.322E4A433B1665F7.title: "&fA New Type Of &aArrow"
 	quest.323A230EB571C4CA.quest_desc: [
@@ -7433,7 +7437,7 @@
 	quest.487A0367385B68BC.quest_desc: [
 		"&6Grains of the End&f shows your mastery of &eEnderIO&f."
 		""
-		"You will need this to craft the &dEnder Transmitter&f, which is needed to complete the &5FTB Pyramid&f."
+		"You will need this to brew &dDew of the Void&f in the &aVAT&f."
 	]
 	quest.487A0367385B68BC.title: "&6Grains of the End"
 	quest.4882D3E03CC01268.quest_desc: [
@@ -9578,7 +9582,7 @@
 	]
 	quest.5DD4E634673638F8.title: "&aLeaf Blower"
 	quest.5DE88B0427A5B039.quest_desc: [
-		"Fifty-six runes, pillars crowned in Bloodstone Brick and Weak Blood Shards, raise the altar to &cTier III&f."
+		"Fifty-two runes and four capstones of Bloodstone Brick raise the altar to &cTier III&f."
 		""
 		"Here you forge the &cMagus Orb of Vitae&f, the &cRitual Diviner [Dusk]&f, and the &cAwakened Activation Crystal&f that the advanced rites demand."
 	]
@@ -12667,6 +12671,10 @@
 		"Once defeated, you can dig down into the center of the arena to mine up the &zChaos Crystal&f."
 		""
 		"&eNote&f: This is an &cextremely dangerous&f fight. It's best to have a &6Draconic Chestpiece&f with a beefy shield."
+		"{@pagebreak}"
+		"&eNote&f: The dragon isn't the only source of &zChaos&f. &aChaos Induced Shards&f and &5Antimatter&f make &zSmall Chaos Fragments&f in Mekanism's &dAntiprotonic Nucleosynthesizer&f."
+		""
+		"Once you have &zChaotic Cores&f, you can also make a &6Chaos Bee&f."
 	]
 	quest.7D2FB7B5F19AC143.title: "The &zChaos Dragon&f"
 	quest.7D3A5740B5857874.quest_desc: [

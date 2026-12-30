@@ -675,7 +675,7 @@
     "ftb.tooltip.modern_industrialization.cables.flux_warning": "§c§l⚠ Attention§f: Do not connect directly to §bFlux Plugs§f, connections may be reset after §6Server Restarts§f.",
     
     "ftb.tooltip.fargostalismans.abominable_energy.source_1": "§7Can be found in Fargo's Treasure Rooms,",
-    "ftb.tooltip.fargostalismans.abominable_energy.source_2": "§7Looted from Bosses or obtained through Particle Collision.§f",
+    "ftb.tooltip.fargostalismans.abominable_energy.source_2": "§7Looted from Bosses or unpacked from Condensed Abominable Energy.§f",
     
     "ftb.tooltip.industrialforegoing.dryrubber.recipe_info": "§aⓘ§f §7Made from§f 750mb of Latex§7 and §9500mb of Water§7.",
     "ftb.tooltip.mekanism.oredictionificator": "§c⚠§f This Block is §cDisabled§f as it may produce incorrect results.",
@@ -721,6 +721,7 @@
     "item.ftbevolution.prismatic_xychorium": "Prismatic Xychorium",
     "item.ftbevolution.dimensional_memory_fragment": "Dimensional Memory Fragment",
     "item.ftbevolution.supercritical_mass": "Supercritical Mass",
+    "item.ftbevolution.condensed_abominable_energy": "Condensed Abominable Energy",
     "item.ftbevolution.xy_aluminum_dust": "Xyluminum Dust",
     "item.ftbevolution.ruby_gem": "Ruby",
     "item.ftbevolution.eclipse_alloy_plate": "Eclipse Alloy Plate",
