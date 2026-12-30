@@ -744,6 +744,7 @@
 			}]
 			tasks: [
 				{
+					consume_items: true
 					count: 4L
 					id: "482357B325B3C0E6"
 					item: {
@@ -763,6 +764,7 @@
 					type: "item"
 				}
 				{
+					consume_items: true
 					count: 2L
 					id: "7E808F141BAA5422"
 					item: {
@@ -1147,7 +1149,7 @@
 		{
 			icon: {
 				components: {
-					"ftbquests:icon": "jei:textures/jei/atlas/gui/icons/info.png"
+					"ftbquests:icon": "jei:textures/gui/sprites/icons/info.png"
 				}
 				id: "ftbquests:custom_icon"
 			}
