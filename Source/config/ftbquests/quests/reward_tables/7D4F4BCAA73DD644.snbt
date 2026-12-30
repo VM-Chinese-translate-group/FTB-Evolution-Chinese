@@ -254,11 +254,8 @@
 		{
 			id: "3291A830E443A256"
 			item: {
-				components: {
-					"ftbquests:missing_item": "the_bumblezone:variant_bee_spawn_egg"
-				}
 				count: 1
-				id: "ftbquests:missing_item"
+				id: "the_bumblezone:variant_bee_spawn_egg"
 			}
 			weight: 10.0f
 		}
@@ -462,7 +459,7 @@
 			feedback_message: "+1 Melee Skill"
 			icon: {
 				components: {
-					"ftbquests:icon": "relics:textures/stats/dealt_damage.png"
+					"ftbquests:icon": "minecraft:textures/mob_effect/strength.png"
 				}
 				id: "ftbquests:custom_icon"
 			}

@@ -833,7 +833,7 @@
 				{
 					count: 4L
 					id: "65F546A56D7A3418"
-					item: { count: 1, id: "neovitae:bloodstone" }
+					item: { count: 1, id: "neovitae:bloodstone_brick" }
 					type: "item"
 				}
 			]

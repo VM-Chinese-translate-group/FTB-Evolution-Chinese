@@ -1128,11 +1128,8 @@
 					count: 4
 					id: "6503BE3B184EBC58"
 					item: {
-						components: {
-							"ftbquests:missing_item": "the_bumblezone:royal_jelly_bottle"
-						}
 						count: 1
-						id: "ftbquests:missing_item"
+						id: "the_bumblezone:royal_jelly_bottle"
 					}
 					random_bonus: 4
 					type: "item"

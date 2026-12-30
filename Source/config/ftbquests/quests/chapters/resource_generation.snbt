@@ -2785,7 +2785,7 @@
 			dependencies: ["46D4262D31E94814"]
 			icon: {
 				components: {
-					"ftbquests:icon": "kubejs:textures/font/icons/item_tag.png"
+					"ftbquests:icon": "betteradvancedtooltips:textures/font/icons/tag/item.png"
 				}
 				id: "ftbquests:custom_icon"
 			}
